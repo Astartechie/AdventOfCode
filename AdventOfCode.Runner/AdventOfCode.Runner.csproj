@@ -16,6 +16,7 @@
   <ItemGroup>
     <ProjectReference Include="..\AdventOfCode.Common\AdventOfCode.Common.csproj" />
     <ProjectReference Include="..\AdventOfCode.Year2015\AdventOfCode.Year2015.csproj" />
+    <ProjectReference Include="..\AdventOfCode.Year2026\AdventOfCode.Year2026.csproj" />
   </ItemGroup>
 
 </Project>
