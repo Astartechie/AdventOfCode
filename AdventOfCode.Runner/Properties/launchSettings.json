@@ -32,6 +32,14 @@
       "commandName": "Project",
       "commandLineArgs": "--year 2015 --day 4 --part 2 --input .\\Inputs\\2015\\4.txt"
     },
+    "AdventOfCode - 2015 Day 5 Part 1": {
+      "commandName": "Project",
+      "commandLineArgs": "--year 2015 --day 5 --part 1 --input .\\Inputs\\2015\\5.txt"
+    },
+    "AdventOfCode - 2015 Day 5 Part 2": {
+      "commandName": "Project",
+      "commandLineArgs": "--year 2015 --day 5 --part 2 --input .\\Inputs\\2015\\5.txt"
+    },
     "AdventOfCode - 2026 Day 1 Part 1": {
       "commandName": "Project",
       "commandLineArgs": "--year 2026 --day 1 --part 1 --input .\\Inputs\\2026\\1.txt"
