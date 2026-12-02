@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Tests/">
+    <Project Path="AdventOfCode.Year2015.Tests/AdventOfCode.Year2015.Tests.csproj" />
+  </Folder>
+  <Project Path="AdventOfCode.Common/AdventOfCode.Common.csproj" />
+  <Project Path="AdventOfCode.Runner/AdventOfCode.Runner.csproj" />
+  <Project Path="AdventOfCode.Year2015/AdventOfCode.Year2015.csproj" />
+</Solution>

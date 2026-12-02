@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "AdventOfCode - 2015 Day 1 Part 1": {
+      "commandName": "Project",
+      "commandLineArgs": "--year 2015 --day 1 --part 1 --input .\\Inputs\\2015\\1.txt"
+    },
+    "AdventOfCode - 2015 Day 1 Part 2": {
+      "commandName": "Project",
+      "commandLineArgs": "--year 2015 --day 1 --part 2 --input .\\Inputs\\2015\\1.txt"
+    }
+  }
+}
